@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Hlavní téma aplikace bez ActionBaru -->
+    <style name="Theme.MyStadium" parent="Theme.Material3.DayNight.NoActionBar">
+
+    </style>
+
+    <!-- Téma pro MainActivity bez akčního panelu (pro jistotu zvlášť) -->
+    <style name="Theme.MyStadium.NoActionBar" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Např. barva pozadí -->
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+
+    <style name="Theme.MyStadium.Splash" parent="Theme.SplashScreen">
+        <!-- Pozadí splash screenu -->
+        <item name="windowSplashScreenBackground">@color/black</item>
+
+        <!-- Zobrazí obrázek přes celou obrazovku -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+
+        <!-- Nepovinně: délka animace -->
+        <item name="windowSplashScreenAnimationDuration">500</item>
+
+        <!-- Přechod na hlavní téma -->
+        <item name="postSplashScreenTheme">@style/Theme.MyStadium</item>
+    </style>
+
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyStadium</string>
+    <string name="add_stadium">Přidat stadion</string>
+    <string name="stadium_name">Název stadionu</string>
+    <string name="home_team">Domácí tým</string>
+    <string name="away_team">Hostující tým</string>
+    <string name="visit_date">Datum návštěvy:</string>
+    <string name="add_photo">Přidat fotku z galerie</string>
+    <string name="notes">Poznámky k návštěvě</string>
+    <string name="save_stadium">Uložit stadion</string>
+    <string name="visited_on">navštíveno</string>
+    <string name="selected_image">Vybraný obrázek</string>
+    <string name="edit">Upravit</string>
+    <string name="stadium_detail_info">%1$s vs %2$s\nNavštíveno dne %3$s</string>
+    <string name="edit_stadium">Upravit stadion</string>
+    <string name="delete">Smazat</string>
+    <string name="back">Zpět</string>
+    <string name="calendar">Kalendář</string>
+    <string name="search_stadium">Vyhledat stadion</string>
+    <string name="like">Oblíbit</string>
+    <string name="stadium_location_capacity">%1$s, kapacita: %2$d</string>
+    <string name="want_to_visit">Chci navštívit</string>
+    <string name="onboarding_title">Vítejte v aplikaci MyStadium!</string>
+    <string name="onboarding_desc">Sledujte navštívené stadiony, plánujte zápasy, označujte oblíbené a prohlížejte si statistiky ze svého fotbalového dobrodružství.</string>
+    <string name="onboarding_continue">Pokračovat</string>
+    <string name="no_stadiums">Zatím jste nepřidali žádný stadion</string>
+    <string name="no_planned_stadiums">Nemáš v plánu navštívit žádný stadion</string>
+    <string name="error_missing_fields">Vyplňte všechna povinná pole</string>
+    <string name="profile">Profil</string>
+    <string name="statistics">Statistiky</string>
+    <string name="number_of_stadiums">Počet stadionů: %1$d</string>
+    <string name="number_of_teams">Počet týmů: %1$d</string>
+    <string name="most_visited_team">Nejčastější tým: %1$s</string>
+    <string name="stadium_visits_last_12_months">Návštěvy stadionů za posledních 6 měsíců</string>
+    <string name="app_version">Verze aplikace: %1$s</string>
+    <string name="quiz_title">Kvíz</string>
+    <string name="play_quiz">Zahraj si kvíz</string>
+    <string name="quiz">Kvíz</string>
+    <string name="loading">Načítám otázky...</string>
+    <string name="quiz_finished">Kvíz dokončen! Správně: %1$d z %2$d</string>
+    <string name="score">Skóre: %1$d / %2$d</string>
+    <string name="quiz_finished_title">Výsledek kvízu</string>
+    <string name="quiz_finished_message">Správně: %1$d z %2$d otázek</string>
+    <string name="ok">OK</string>
+
+</resources>
